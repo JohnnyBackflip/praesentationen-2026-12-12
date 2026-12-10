@@ -2,4 +2,5 @@
 
 Jede Person hat einen eigenen Ordner mit ihrer Präsentation.
 
-- `Felix/` – Unser Anbaukonzept
+- [`Felix/`](Felix) – Unser Anbaukonzept
+- [`Adrian/`](Adrian) – Vom Ausbau zum fertigen Raum (Foto-Dia)
