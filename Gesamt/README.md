@@ -1,6 +1,6 @@
 # Alle Teile in einer Datei
 
-Die Präsentationen aller Vortragenden für Samstag, 12.12.2026, hintereinander in einer Datei. 65 Folien, in der Reihenfolge des Ablaufs von Folie 2. Die Foliennummern laufen durch, die Fußzeile nennt weiter den jeweiligen Teil.
+Die Präsentationen aller Vortragenden für Samstag, 12.12.2026, hintereinander in einer Datei. 52 Folien, in der Reihenfolge des Ablaufs von Folie 2. Die Foliennummern laufen durch, die Fußzeile nennt weiter den jeweiligen Teil.
 
 - [Gesamtpräsentation als PDF ansehen](Infoveranstaltung_Herbs_and_Terps_Gesamt.pdf)
 - [PowerPoint-Datei herunterladen](Infoveranstaltung_Herbs_and_Terps_Gesamt.pptx)
@@ -8,13 +8,15 @@ Die Präsentationen aller Vortragenden für Samstag, 12.12.2026, hintereinander 
 | Teil | Thema | Wer | Folien |
 |---|---|---|---|
 | 1 | Begrüßung und Vision | Pascal | 1 bis 7 |
-| 2 | Projektentwicklung: Halle und Fahrplan | Benedict | 8 bis 19 |
-| 3 | Finanzen: Vorstellung Kassenwart | Robert | 20 bis 25 |
-| 4 | Halle und Ausbau | Adrian | 26 bis 46 |
-| 5 | Anbau und Technik | Felix | 47 bis 60 |
-| 6 | Mitgliedschaft | Pascal | 61 bis 65 |
+| 2 | Projektentwicklung: Halle und Fahrplan | Benedict | 8 bis 17 |
+| 3 | Finanzen: Vorstellung Kassenwart | Robert | 18 bis 22 |
+| 4 | Halle und Ausbau | Adrian | 23 bis 33 |
+| 5 | Anbau und Technik | Felix | 34 bis 47 |
+| 6 | Mitgliedschaft | Pascal | 48 bis 52 |
 
 Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentationen gebaut. Ändert sich ein Teil, wird sie neu erzeugt.
+
+In der Gesamtdatei fehlen einige Folien, die in den Einzelpräsentationen noch enthalten sind: die Schlussfolie von Robert und zehn Folien von Adrian.
 
 ## Alle Folien
 
@@ -90,6 +92,8 @@ Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentati
 
 ![Folie 17](Vorschau/folie-17.jpg)
 
+### Teil 3: Finanzen: Vorstellung Kassenwart (Robert)
+
 **Folie 18**
 
 ![Folie 18](Vorschau/folie-18.jpg)
@@ -97,8 +101,6 @@ Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentati
 **Folie 19**
 
 ![Folie 19](Vorschau/folie-19.jpg)
-
-### Teil 3: Finanzen: Vorstellung Kassenwart (Robert)
 
 **Folie 20**
 
@@ -112,6 +114,8 @@ Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentati
 
 ![Folie 22](Vorschau/folie-22.jpg)
 
+### Teil 4: Halle und Ausbau (Adrian)
+
 **Folie 23**
 
 ![Folie 23](Vorschau/folie-23.jpg)
@@ -123,8 +127,6 @@ Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentati
 **Folie 25**
 
 ![Folie 25](Vorschau/folie-25.jpg)
-
-### Teil 4: Halle und Ausbau (Adrian)
 
 **Folie 26**
 
@@ -157,6 +159,8 @@ Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentati
 **Folie 33**
 
 ![Folie 33](Vorschau/folie-33.jpg)
+
+### Teil 5: Anbau und Technik (Felix)
 
 **Folie 34**
 
@@ -210,11 +214,11 @@ Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentati
 
 ![Folie 46](Vorschau/folie-46.jpg)
 
-### Teil 5: Anbau und Technik (Felix)
-
 **Folie 47**
 
 ![Folie 47](Vorschau/folie-47.jpg)
+
+### Teil 6: Mitgliedschaft (Pascal)
 
 **Folie 48**
 
@@ -235,57 +239,3 @@ Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentati
 **Folie 52**
 
 ![Folie 52](Vorschau/folie-52.jpg)
-
-**Folie 53**
-
-![Folie 53](Vorschau/folie-53.jpg)
-
-**Folie 54**
-
-![Folie 54](Vorschau/folie-54.jpg)
-
-**Folie 55**
-
-![Folie 55](Vorschau/folie-55.jpg)
-
-**Folie 56**
-
-![Folie 56](Vorschau/folie-56.jpg)
-
-**Folie 57**
-
-![Folie 57](Vorschau/folie-57.jpg)
-
-**Folie 58**
-
-![Folie 58](Vorschau/folie-58.jpg)
-
-**Folie 59**
-
-![Folie 59](Vorschau/folie-59.jpg)
-
-**Folie 60**
-
-![Folie 60](Vorschau/folie-60.jpg)
-
-### Teil 6: Mitgliedschaft (Pascal)
-
-**Folie 61**
-
-![Folie 61](Vorschau/folie-61.jpg)
-
-**Folie 62**
-
-![Folie 62](Vorschau/folie-62.jpg)
-
-**Folie 63**
-
-![Folie 63](Vorschau/folie-63.jpg)
-
-**Folie 64**
-
-![Folie 64](Vorschau/folie-64.jpg)
-
-**Folie 65**
-
-![Folie 65](Vorschau/folie-65.jpg)

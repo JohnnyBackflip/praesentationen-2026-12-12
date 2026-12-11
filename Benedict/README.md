@@ -1,6 +1,6 @@
 # Halle und Fahrplan
 
-Präsentation von Benedict für Samstag, 12.12.2026. 12 Folien: kurze Vorstellung, Team, Standort, Grundriss der Halle und der Fahrplan bis zur ersten Abgabe.
+Präsentation von Benedict für Samstag, 12.12.2026. 10 Folien: kurze Vorstellung, Team, Standort, Grundriss der Halle und der Fahrplan bis zur ersten Abgabe.
 
 - [Präsentation als PDF ansehen](Halle_und_Fahrplan_Herbs_and_Terps.pdf)
 - [PowerPoint-Datei herunterladen](Halle_und_Fahrplan_Herbs_and_Terps.pptx)
@@ -46,11 +46,3 @@ Präsentation von Benedict für Samstag, 12.12.2026. 12 Folien: kurze Vorstellun
 **Folie 10**
 
 ![Folie 10](Vorschau/folie-10.jpg)
-
-**Folie 11**
-
-![Folie 11](Vorschau/folie-11.jpg)
-
-**Folie 12**
-
-![Folie 12](Vorschau/folie-12.jpg)
