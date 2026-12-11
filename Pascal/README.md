@@ -1,9 +1,9 @@
 # Willkommen bei Herbs & Terps
 
-Präsentation von Pascal für Samstag, 12.12.2026. 12 Folien in zwei Teilen:
+Präsentation von Pascal für Samstag, 12.12.2026. 13 Folien in zwei Teilen:
 
 - **Teil 1 (Folien 1 bis 7), zu Beginn:** Begrüßung, Ablauf, kurze Vorstellung, unsere Vision und der Weg durch die Bürokratie bis heute. Danach übernimmt Ben.
-- **Teil 2 (Folien 8 bis 12), nach Felix:** die Mitgliedschaft und die Fragerunde.
+- **Teil 2 (Folien 8 bis 13), nach Felix:** die Mitgliedschaft, die freiwillige Unterstützung des Vereins und die Fragerunde.
 
 Dateien:
 
@@ -59,3 +59,7 @@ Dateien:
 **Folie 12**
 
 ![Folie 12](Vorschau/folie-12.jpg)
+
+**Folie 13**
+
+![Folie 13](Vorschau/folie-13.jpg)

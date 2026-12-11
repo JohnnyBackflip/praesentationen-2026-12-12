@@ -1,6 +1,6 @@
 # Alle Teile in einer Datei
 
-Die Präsentationen aller Vortragenden für Samstag, 12.12.2026, hintereinander in einer Datei. 52 Folien, in der Reihenfolge des Ablaufs von Folie 2. Die Foliennummern laufen durch, die Fußzeile nennt weiter den jeweiligen Teil.
+Die Präsentationen aller Vortragenden für Samstag, 12.12.2026, hintereinander in einer Datei. 53 Folien, in der Reihenfolge des Ablaufs von Folie 2. Die Foliennummern laufen durch, die Fußzeile nennt weiter den jeweiligen Teil.
 
 - [Gesamtpräsentation als PDF ansehen](Infoveranstaltung_Herbs_and_Terps_Gesamt.pdf)
 - [PowerPoint-Datei herunterladen](Infoveranstaltung_Herbs_and_Terps_Gesamt.pptx)
@@ -12,7 +12,7 @@ Die Präsentationen aller Vortragenden für Samstag, 12.12.2026, hintereinander 
 | 3 | Finanzen: Vorstellung Kassenwart | Robert | 18 bis 22 |
 | 4 | Halle und Ausbau | Adrian | 23 bis 33 |
 | 5 | Anbau und Technik | Felix | 34 bis 47 |
-| 6 | Mitgliedschaft | Pascal | 48 bis 52 |
+| 6 | Mitgliedschaft | Pascal | 48 bis 53 |
 
 Die Fragerunde folgt nach Teil 6. Die Gesamtdatei wird aus den Einzelpräsentationen gebaut. Ändert sich ein Teil, wird sie neu erzeugt.
 
@@ -239,3 +239,7 @@ In der Gesamtdatei fehlen einige Folien, die in den Einzelpräsentationen noch e
 **Folie 52**
 
 ![Folie 52](Vorschau/folie-52.jpg)
+
+**Folie 53**
+
+![Folie 53](Vorschau/folie-53.jpg)

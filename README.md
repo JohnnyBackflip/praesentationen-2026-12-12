@@ -2,7 +2,7 @@
 
 Jede Person hat einen eigenen Ordner mit ihrer Präsentation.
 
-Alle Teile hintereinander in einer Datei: [`Gesamt/`](Gesamt) (52 Folien).
+Alle Teile hintereinander in einer Datei: [`Gesamt/`](Gesamt) (53 Folien).
 
 - [`Felix/`](Felix) – Unser Anbaukonzept
 - [`Adrian/`](Adrian) – Vom Ausbau zum fertigen Raum (Foto-Dia)
