@@ -1,4 +1,4 @@
-# Unsere Halle, unser Fahrplan
+# Halle und Fahrplan
 
 Präsentation von Benedict für Samstag, 12.12.2026. 12 Folien: kurze Vorstellung, Team, Standort, Grundriss der Halle und der Fahrplan bis zur ersten Abgabe.
 
