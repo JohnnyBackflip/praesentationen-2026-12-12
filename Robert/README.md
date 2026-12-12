@@ -1,6 +1,6 @@
-# Kurz vorgestellt: Robert Steffen
+# Kurz vorgestellt: Robert
 
-Präsentation von Robert für Samstag, 12.12.2026. 6 Folien: kurz zur Person, der berufliche Weg, die Arbeit heute und die Aufgabe als Kassenwart im Verein.
+Präsentation von Robert für Samstag, 12.12.2026. 5 Folien: kurz zur Person, der berufliche Weg und die Aufgabe als Kassenwart im Verein.
 
 - [Präsentation als PDF ansehen](Vorstellung_Robert_Herbs_and_Terps.pdf)
 - [PowerPoint-Datei herunterladen](Vorstellung_Robert_Herbs_and_Terps.pptx)
@@ -26,7 +26,3 @@ Präsentation von Robert für Samstag, 12.12.2026. 6 Folien: kurz zur Person, de
 **Folie 5**
 
 ![Folie 5](Vorschau/folie-05.jpg)
-
-**Folie 6**
-
-![Folie 6](Vorschau/folie-06.jpg)
